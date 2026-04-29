@@ -1,0 +1,30 @@
+
+
+.banner {
+    background-image: linear-gradient(rgba(179, 139, 139, 0.2), rgba(255, 255, 255, 0.1)), url("../../images/banner.jpeg");
+    background-size: cover;
+    background-position: center;
+    min-height: 70vh; 
+    display: flex;
+    align-items: center; 
+    justify-content: flex-start; 
+    color: #FFFFFF; 
+    text-align: left; 
+}
+
+
+.banner .container {
+    margin-left: 10%; 
+    max-width: 500px; 
+}
+
+.banner h1 {
+    font-size: 60px;
+    margin: 0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); 
+
+.banner h2 {
+    font-size: 24px;
+    opacity: 1; 
+    color: #FFFFFF; 
+}
